@@ -1,34 +1,35 @@
 
-# Landing Page de Portfólio
 
-Este projeto é uma landing page interativa desenvolvida para apresentar projetos de forma moderna, dinâmica e visualmente atraente. O objetivo é proporcionar uma experiência envolvente para visitantes, destacando os principais trabalhos ou serviços de maneira clara e profissional.
+# Portfolio Landing Page
 
-## Funcionalidades
+This project is an interactive landing page designed to showcase projects in a modern, dynamic, and visually appealing way. The goal is to provide an engaging experience for visitors, highlighting main works or services clearly and professionally.
 
-- Painel de projetos com navegação por setas, permitindo alternar entre diferentes imagens e descrições.
-- Layout responsivo, adaptando-se a diferentes tamanhos de tela (desktop, tablet e mobile).
-- Seção "Quem Somos" para apresentação da equipe ou empresa.
-- Rodapé com links para redes sociais e informações de copyright.
-- Design moderno, com efeitos visuais, transições suaves e uso de imagens temáticas.
+## Features
 
-## Tecnologias Utilizadas
+- Project panel with arrow navigation, allowing users to switch between different images and descriptions.
+- Responsive layout, adapting to various screen sizes (desktop, tablet, and mobile).
+- "About Us" section to present the team or company.
+- Footer with social media links and copyright information.
+- Modern design with visual effects, smooth transitions, and themed images.
 
-- **HTML5**: Estrutura da página.
-- **CSS3**: Estilização, responsividade e efeitos visuais.
-- **JavaScript**: Interatividade para navegação entre os projetos.
-- **Imagens**: Assets dos projetos e ícones.
+## Technologies Used
 
-## Estrutura de Pastas
+- **HTML5**: Page structure.
+- **CSS3**: Styling, responsiveness, and visual effects.
+- **JavaScript**: Interactivity for project navigation.
+- **Images**: Project assets and icons.
 
-- `src/css`: Arquivo principal de estilos.
-- `src/js`: Script principal para interatividade do painel.
-- `src/imagens`: Imagens dos projetos e ícones.
-- `index.html`: Página principal do projeto.
+## Folder Structure
 
-## Como usar
+- `src/css`: Main stylesheet.
+- `src/js`: Main script for panel interactivity.
+- `src/imagens`: Project images and icons.
+- `index.html`: Main project page.
 
-Basta abrir o arquivo `index.html` no navegador. Não é necessário nenhum servidor ou configuração adicional.
+## How to Use
 
-## Objetivo
+Simply open the `index.html` file in your browser. No server or additional configuration is required.
 
-Este projeto foi desenvolvido para praticar habilidades de desenvolvimento web, organização de código e criação de interfaces interativas e responsivas.
+## Purpose
+
+This project was developed to practice web development skills, code organization, and the creation of interactive and responsive interfaces.
